@@ -1,0 +1,11 @@
+Topics – AI-Powered Analytics
+
+1)Introduction to AI in Analytics – Understanding how AI enhances decision-making.
+
+2)Natural Language Querying – Asking questions in plain English and getting insights.
+
+3)Predictive Analytics with AI – Forecasting future outcomes using ML/AI.
+
+4)AI in Business Dashboards – Adding intelligence to dashboards for dynamic insights.
+
+5)Case Study: AI in Retail Analytics – How AI helps retail companies improve customer experience and sales.
